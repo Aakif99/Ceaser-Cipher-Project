@@ -10,11 +10,16 @@
         background-color: #f5f6fa;
         color: #2f3640;
         margin: 0;
+        padding: 20px;
       }
-
       h1 {
         text-align: center;
         margin-bottom: 20px;
+      }
+      .back-link {
+        display: inline-block;
+        margin-bottom: 16px;
+        color: #2f3640;
       }
       iframe {
         width: 100%;
@@ -27,8 +32,8 @@
     </style>
   </head>
   <body>
-    <h1>📘 Caesar Cipher Documentation</h1>
-
-    <iframe id="pdf-viewer" src="../docs/documentation.pdf"></iframe>
+    <a class="back-link" href="../index.html">&larr; Back to home</a>
+    <h1>Caesar Cipher Documentation</h1>
+    <iframe id="pdf-viewer" title="Caesar Cipher project documentation (PDF)" src="../docs/documentation.pdf"></iframe>
   </body>
 </html>

@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ceaser Cipher</title>
+    <title>Caesar Cipher</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <header>
       <nav id="nav-bar">
-        <div id="logo">Ceaser Cipher</div>
+        <div id="logo">Caesar Cipher</div>
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="page/encryption.html">Encryption</a></li>
@@ -22,7 +22,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="page/encryption.html">Encryption</a></li>
             <li><a href="page/decryption.html">Decryption</a></li>
-            <li><a href="page/documentation.html">Decryption</a></li>
+            <li><a href="page/documentation.html">Documentation</a></li>
           </ul>
         </div>
       </nav>
@@ -33,57 +33,25 @@
         The Caesar Cipher Generator is a classic cryptography tool that
         demonstrates one of the oldest and simplest forms of encryption. It
         works by shifting each letter in the plaintext by a fixed number of
-        positions down the alphabet. For example, with a shift of 3, “A” becomes
-        “D”, “B” becomes “E”, and so on. This makes it a perfect introduction to
+        positions down the alphabet. For example, with a shift of 3, "A" becomes
+        "D", "B" becomes "E", and so on. This makes it a perfect introduction to
         understanding basic encryption and decryption concepts in computer
         science.
         <br />
         <br />
         The tool allows users to input any text and choose a custom shift value
-        to generate the encoded message instantly. It also provides an option to
+        to generate the encoded message. It also provides an option to
         decode previously encrypted text using the same shift key. The Caesar
-        Cipher Generator works efficiently with both uppercase and lowercase
-        characters while ignoring non-alphabet symbols. This ensures that
+        Cipher Generator works with both uppercase and lowercase
+        characters while ignoring non-alphabet symbols, so
         punctuation and spacing remain unchanged during encryption.
         <br />
         <br />
-
-        The user-friendly interface displays real-time results as the user
-        types, making it ideal for beginners experimenting with cryptography.
-        Developers can use this project to explore how text manipulation and
-        ASCII character codes work in programming. The generator also includes
-        error handling for invalid input and ensures smooth performance across
-        different browsers. Its lightweight JavaScript logic makes it easy to
-        integrate into any web project. Overall, the Caesar Cipher Generator
-        combines simplicity, learning, and functionality in one compact tool for
-        both educational and practical encryption use cases.
+        Use the Encryption and Decryption pages in the navigation bar to try
+        it. Any integer shift key works: values are normalized to the
+        0-25 range, so a shift of 29 behaves the same as a shift of 3.
       </p>
     </main>
-    <script src="js/app.js">
-              let plainText = document.querySelector("#plain-text");
-      let shiftKey = document.querySelector("#shift-key");
-      let result = document.querySelector("#result");
-      let encryptBtn = document.querySelector("#encrypt-btn");
-      let decBtn = document.querySelector("#dec-btn");
-      let incBtn = document.querySelector("#inc-btn");
-
-      incBtn.addEventListener("click", () => {
-        shiftKey.value++;
-      });
-      decBtn.addEventListener("click", () => {
-        if (shiftKey.value > 0) {
-          shiftKey.value--;
-        }
-      });
-
-      encryptBtn.addEventListener("click", () => {
-        console.log("Button was Clicked");
-        if (plainText !== "") {
-          let string = plainText.value;
-          result.value = string;
-        }
-
-      });
-    </script>
+    <script src="js/app.js"></script>
   </body>
 </html>
